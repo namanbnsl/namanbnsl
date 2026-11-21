@@ -8,11 +8,11 @@ Right now I'm working on **eduvids** and **supertype**.
 
 ### Projects
 
-- [farpoint](https://github.com/namanbnsl/farpoint): analyses your coding agent sessions and adapts them to you.
-- [RosettaBench](https://namanbnsl.github.io/RosettaBench/): a contamination-free benchmark that measures learning, not memorization.
 - [eduvids.app](https://eduvids.app): turns a text prompt into an educational video and posts it to YouTube and X.
-- ministories-llm: a ~170M-parameter LLM I pretrained on TinyStories on a single V100.
+- [RosettaBench](https://namanbnsl.github.io/RosettaBench/): a contamination-free benchmark that measures learning, not memorization.
 - CrisisNet: detects fires from sensors, confirms them with a fine-tuned YOLO model on a webcam, and posts alerts with a map to Bluesky. Won TISBHacks 2026.
+- [farpoint](https://github.com/namanbnsl/farpoint): analyses your coding agent sessions and adapts them to you.
+- ministories-llm: a ~170M-parameter LLM I pretrained on TinyStories on a single V100.
 - lime: a no-code ecommerce store with an admin dashboard, API and npm SDK.
 - airblock: a web3 CRM and SDK for wallet analytics ([docs](https://docs.airblock.ai/), which I wrote).
 - newweb: a web3 blogging platform on IPFS where posts can be bought, sold and tipped.
